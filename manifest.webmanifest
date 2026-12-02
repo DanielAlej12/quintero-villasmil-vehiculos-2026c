@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "TranZitMotor — Control Vehicular",
+  "short_name": "TranZitMotor",
+  "description": "Sistema de control de mantenimiento, reparaciones, repuestos y combustible.",
+  "start_url": "./#dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#e86a00",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <title>Sedán</title>
+  <defs>
+    <pattern id="halftone" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.8" fill="#120402" opacity="0.22"/>
+      <circle cx="8" cy="8" r="1.8" fill="#120402" opacity="0.22"/>
+    </pattern>
+  </defs>
+  <!-- Comic background -->
+  <rect x="0" y="0" width="800" height="500" fill="#5e0b02"/>
+  <polygon points="0,0 800,0 800,320 0,240" fill="#a81804"/>
+  <polygon points="60,80 740,50 690,260 110,290" fill="#df3a03" opacity="0.85"/>
+  <rect x="0" y="0" width="800" height="500" fill="url(#halftone)"/>
+  <!-- Action speed lines -->
+  <line x1="30" y1="90" x2="210" y2="90" stroke="#ff9c24" stroke-width="5" stroke-linecap="round"/>
+  <line x1="60" y1="115" x2="180" y2="115" stroke="#f86906" stroke-width="3" stroke-linecap="round"/>
+  <line x1="580" y1="85" x2="760" y2="85" stroke="#ff9c24" stroke-width="5" stroke-linecap="round"/>
+  <line x1="610" y1="110" x2="730" y2="110" stroke="#f86906" stroke-width="3" stroke-linecap="round"/>
+  <!-- Ground shadow -->
+  <ellipse cx="400" cy="395" rx="295" ry="34" fill="#120402" opacity="0.75"/>
+  <ellipse cx="400" cy="395" rx="260" ry="18" fill="#1d0502" opacity="0.6"/>
+  <!-- Three-box classic sedan silhouette -->
+  <path d="M 122,345 L 135,265 L 245,262 L 325,185 L 495,185 L 575,265 L 682,285 L 675,348 L 122,348 Z" fill="#f86906" stroke="#120402" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Lower cel-shaded panel -->
+  <path d="M 122,316 L 675,316 L 675,348 L 122,348 Z" fill="#a81804" stroke="#120402" stroke-width="5"/>
+  <!-- Highlight beltline -->
+  <line x1="135" y1="265" x2="675" y2="285" stroke="#ff9c24" stroke-width="5"/>
+  <!-- Cabin windows -->
+  <path d="M 258,258 L 332,198 L 402,198 L 402,258 Z" fill="#1d0502" stroke="#120402" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M 416,198 L 488,198 L 552,258 L 416,258 Z" fill="#1d0502" stroke="#120402" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Window gloss -->
+  <polygon points="274,252 336,204 362,204 312,252" fill="#ff9c24" opacity="0.65"/>
+  <polygon points="430,204 480,204 522,252 478,252" fill="#ff9c24" opacity="0.65"/>
+  <!-- Door line & accent -->
+  <line x1="408" y1="198" x2="408" y2="316" stroke="#120402" stroke-width="5"/>
+  <rect x="235" y="280" width="320" height="18" fill="#df3a03" stroke="#120402" stroke-width="4"/>
+  <!-- Headlight & bumper -->
+  <polygon points="585,275 668,290 648,308 582,295" fill="#ff9c24" stroke="#120402" stroke-width="5"/>
+  <rect x="115" y="335" width="568" height="22" rx="6" fill="#1d0502" stroke="#120402" stroke-width="5"/>
+  <!-- Wheel arches -->
+  <path d="M 162,352 A 64,64 0 0,1 290,352 Z" fill="#1d0502" stroke="#120402" stroke-width="7"/>
+  <path d="M 502,352 A 64,64 0 0,1 630,352 Z" fill="#1d0502" stroke="#120402" stroke-width="7"/>
+    <g>
+    <circle cx="226" cy="355" r="54" fill="#1d0502" stroke="#120402" stroke-width="7"/>
+    <circle cx="226" cy="355" r="46" fill="none" stroke="#5e0b02" stroke-width="3"/>
+    <path d="M 182,345 A 44,44 0 0,1 241,311" fill="none" stroke="#ff9c24" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="226" cy="355" r="32" fill="#df3a03" stroke="#120402" stroke-width="5"/>
+    <circle cx="226" cy="355" r="26" fill="#f86906" stroke="#120402" stroke-width="3"/>
+    <line x1="234.5" y1="351.9" x2="252.3" y2="345.4" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="234.5" y1="351.9" x2="252.3" y2="345.4" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="231.5" y1="362.1" x2="243.2" y2="377.1" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="231.5" y1="362.1" x2="243.2" y2="377.1" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="221.0" y1="362.5" x2="210.3" y2="378.2" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="221.0" y1="362.5" x2="210.3" y2="378.2" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="217.3" y1="352.5" x2="199.1" y2="347.3" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="217.3" y1="352.5" x2="199.1" y2="347.3" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="225.7" y1="346.0" x2="225.0" y2="327.0" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="225.7" y1="346.0" x2="225.0" y2="327.0" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="226" cy="355" r="11" fill="#a81804" stroke="#120402" stroke-width="4"/>
+    <circle cx="224" cy="353" r="4" fill="#ff9c24"/>
+  </g>
+
+    <g>
+    <circle cx="566" cy="355" r="54" fill="#1d0502" stroke="#120402" stroke-width="7"/>
+    <circle cx="566" cy="355" r="46" fill="none" stroke="#5e0b02" stroke-width="3"/>
+    <path d="M 522,345 A 44,44 0 0,1 581,311" fill="none" stroke="#ff9c24" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="566" cy="355" r="32" fill="#df3a03" stroke="#120402" stroke-width="5"/>
+    <circle cx="566" cy="355" r="26" fill="#f86906" stroke="#120402" stroke-width="3"/>
+    <line x1="574.5" y1="351.9" x2="592.3" y2="345.4" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="574.5" y1="351.9" x2="592.3" y2="345.4" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="571.5" y1="362.1" x2="583.2" y2="377.1" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="571.5" y1="362.1" x2="583.2" y2="377.1" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="561.0" y1="362.5" x2="550.3" y2="378.2" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="561.0" y1="362.5" x2="550.3" y2="378.2" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="557.3" y1="352.5" x2="539.1" y2="347.3" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="557.3" y1="352.5" x2="539.1" y2="347.3" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="565.7" y1="346.0" x2="565.0" y2="327.0" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="565.7" y1="346.0" x2="565.0" y2="327.0" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="566" cy="355" r="11" fill="#a81804" stroke="#120402" stroke-width="4"/>
+    <circle cx="564" cy="353" r="4" fill="#ff9c24"/>
+  </g>
+
+  <!-- Comic caption badge -->
+  <g transform="translate(36, 36)">
+    <polygon points="4,4 244,0 238,48 0,52" fill="#120402"/>
+    <polygon points="0,0 240,-4 234,44 -4,48" fill="#ff9c24" stroke="#120402" stroke-width="4"/>
+    <text x="118" y="30" font-family="Impact, Arial Black, sans-serif" font-size="24" font-weight="900" fill="#120402" text-anchor="middle" letter-spacing="2">SEDÁN</text>
+  </g>
+  <!-- Comic border -->
+  <rect x="8" y="8" width="784" height="484" fill="none" stroke="#120402" stroke-width="8"/>
+</svg>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <title>Hatchback</title>
+  <defs>
+    <pattern id="halftone" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.8" fill="#120402" opacity="0.22"/>
+      <circle cx="8" cy="8" r="1.8" fill="#120402" opacity="0.22"/>
+    </pattern>
+  </defs>
+  <!-- Comic background -->
+  <rect x="0" y="0" width="800" height="500" fill="#5e0b02"/>
+  <polygon points="0,0 800,0 800,320 0,240" fill="#a81804"/>
+  <polygon points="60,80 740,50 690,260 110,290" fill="#df3a03" opacity="0.85"/>
+  <rect x="0" y="0" width="800" height="500" fill="url(#halftone)"/>
+  <!-- Action speed lines -->
+  <line x1="30" y1="90" x2="210" y2="90" stroke="#ff9c24" stroke-width="5" stroke-linecap="round"/>
+  <line x1="60" y1="115" x2="180" y2="115" stroke="#f86906" stroke-width="3" stroke-linecap="round"/>
+  <line x1="580" y1="85" x2="760" y2="85" stroke="#ff9c24" stroke-width="5" stroke-linecap="round"/>
+  <line x1="610" y1="110" x2="730" y2="110" stroke="#f86906" stroke-width="3" stroke-linecap="round"/>
+  <!-- Ground shadow -->
+  <ellipse cx="400" cy="395" rx="295" ry="34" fill="#120402" opacity="0.75"/>
+  <ellipse cx="400" cy="395" rx="260" ry="18" fill="#1d0502" opacity="0.6"/>
+  <!-- Roof spoiler -->
+  <polygon points="155,198 205,204 198,222 150,216" fill="#1d0502" stroke="#120402" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Compact hatchback body -->
+  <path d="M 152,345 L 178,218 L 285,175 L 485,175 L 575,255 L 655,285 L 648,348 L 152,348 Z" fill="#f86906" stroke="#120402" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Lower cel-shaded band -->
+  <path d="M 152,315 L 648,315 L 648,348 L 152,348 Z" fill="#a81804" stroke="#120402" stroke-width="5"/>
+  <!-- Windows -->
+  <path d="M 195,222 L 292,190 L 365,190 L 365,252 L 188,252 Z" fill="#1d0502" stroke="#120402" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M 382,190 L 478,190 L 542,252 L 382,252 Z" fill="#1d0502" stroke="#120402" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Glass highlights -->
+  <polygon points="212,224 295,198 322,198 242,245 202,245" fill="#ff9c24" opacity="0.65"/>
+  <polygon points="398,198 468,198 515,245 452,245" fill="#ff9c24" opacity="0.65"/>
+  <!-- Door crease & accent -->
+  <path d="M 245,272 L 535,272 L 525,296 L 238,296 Z" fill="#df3a03" stroke="#120402" stroke-width="4"/>
+  <!-- Headlight & bumper -->
+  <polygon points="575,272 642,288 625,308 572,294" fill="#ff9c24" stroke="#120402" stroke-width="5"/>
+  <rect x="145" y="335" width="510" height="22" rx="6" fill="#1d0502" stroke="#120402" stroke-width="5"/>
+  <!-- Wheel arches -->
+  <path d="M 185,352 A 64,64 0 0,1 313,352 Z" fill="#1d0502" stroke="#120402" stroke-width="7"/>
+  <path d="M 485,352 A 64,64 0 0,1 613,352 Z" fill="#1d0502" stroke="#120402" stroke-width="7"/>
+    <g>
+    <circle cx="249" cy="355" r="54" fill="#1d0502" stroke="#120402" stroke-width="7"/>
+    <circle cx="249" cy="355" r="46" fill="none" stroke="#5e0b02" stroke-width="3"/>
+    <path d="M 205,345 A 44,44 0 0,1 264,311" fill="none" stroke="#ff9c24" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="249" cy="355" r="32" fill="#df3a03" stroke="#120402" stroke-width="5"/>
+    <circle cx="249" cy="355" r="26" fill="#f86906" stroke="#120402" stroke-width="3"/>
+    <line x1="257.5" y1="351.9" x2="275.3" y2="345.4" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="257.5" y1="351.9" x2="275.3" y2="345.4" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="254.5" y1="362.1" x2="266.2" y2="377.1" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="254.5" y1="362.1" x2="266.2" y2="377.1" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="244.0" y1="362.5" x2="233.3" y2="378.2" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="244.0" y1="362.5" x2="233.3" y2="378.2" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="240.3" y1="352.5" x2="222.1" y2="347.3" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="240.3" y1="352.5" x2="222.1" y2="347.3" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="248.7" y1="346.0" x2="248.0" y2="327.0" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="248.7" y1="346.0" x2="248.0" y2="327.0" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="249" cy="355" r="11" fill="#a81804" stroke="#120402" stroke-width="4"/>
+    <circle cx="247" cy="353" r="4" fill="#ff9c24"/>
+  </g>
+
+    <g>
+    <circle cx="549" cy="355" r="54" fill="#1d0502" stroke="#120402" stroke-width="7"/>
+    <circle cx="549" cy="355" r="46" fill="none" stroke="#5e0b02" stroke-width="3"/>
+    <path d="M 505,345 A 44,44 0 0,1 564,311" fill="none" stroke="#ff9c24" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="549" cy="355" r="32" fill="#df3a03" stroke="#120402" stroke-width="5"/>
+    <circle cx="549" cy="355" r="26" fill="#f86906" stroke="#120402" stroke-width="3"/>
+    <line x1="557.5" y1="351.9" x2="575.3" y2="345.4" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="557.5" y1="351.9" x2="575.3" y2="345.4" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="554.5" y1="362.1" x2="566.2" y2="377.1" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="554.5" y1="362.1" x2="566.2" y2="377.1" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="544.0" y1="362.5" x2="533.3" y2="378.2" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="544.0" y1="362.5" x2="533.3" y2="378.2" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="540.3" y1="352.5" x2="522.1" y2="347.3" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="540.3" y1="352.5" x2="522.1" y2="347.3" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/><line x1="548.7" y1="346.0" x2="548.0" y2="327.0" stroke="#120402" stroke-width="7" stroke-linecap="round"/><line x1="548.7" y1="346.0" x2="548.0" y2="327.0" stroke="#ff9c24" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="549" cy="355" r="11" fill="#a81804" stroke="#120402" stroke-width="4"/>
+    <circle cx="547" cy="353" r="4" fill="#ff9c24"/>
+  </g>
+
+  <!-- Comic caption badge -->
+  <g transform="translate(36, 36)">
+    <polygon points="4,4 244,0 238,48 0,52" fill="#120402"/>
+    <polygon points="0,0 240,-4 234,44 -4,48" fill="#ff9c24" stroke="#120402" stroke-width="4"/>
+    <text x="118" y="30" font-family="Impact, Arial Black, sans-serif" font-size="24" font-weight="900" fill="#120402" text-anchor="middle" letter-spacing="2">HATCHBACK</text>
+  </g>
+  <!-- Comic border -->
+  <rect x="8" y="8" width="784" height="484" fill="none" stroke="#120402" stroke-width="8"/>
+</svg>
