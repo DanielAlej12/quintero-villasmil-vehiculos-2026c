@@ -41,11 +41,6 @@ export function formatDistance(km, unit = 'km', locale = 'es-ES', decimals = 0) 
   return `${formatted} ${unit === 'mi' ? 'mi' : 'km'}`;
 }
 
-/**
- * Formatea un importe. El valor recibido SIEMPRE está en USD base.
- * La preferencia de moneda solo cambia el símbolo mostrado (no convierte).
- * PDF §3.7: "cambiarla no convierte importes históricos."
- */
 export function formatMoney(amountInUsd, currency = 'USD', locale = 'es-ES') {
   const numAmount = Number(amountInUsd) || 0;
   const formattedNum = new Intl.NumberFormat(locale, {
