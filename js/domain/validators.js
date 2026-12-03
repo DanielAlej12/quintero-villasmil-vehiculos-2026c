@@ -1,15 +1,11 @@
 import { displayUnitToKm, formatDistance, roundMoney, toLocalIsoMinute } from './formatters.js';
 
-// Acepta solo números finitos >= 0 con como máximo 2 decimales REALES.
-// Antes: 10.123 pasaba (Math.round(10.123*100)/100 === Number(10.123.toFixed(2)) → true)
-// Ahora: 10.123 se rechaza porque |10.123 - 10.12| > 1e-9
 function isValidTwoDecimals(num) {
   if (typeof num !== 'number' || !Number.isFinite(num) || num < 0) return false;
   const rounded = Math.round(num * 100) / 100;
   return Math.abs(num - rounded) < 1e-9;
 }
 
-// Odómetro: entero no negativo, tope de seguridad.
 function isValidOdometerKm(odoKm) {
   return Number.isInteger(odoKm) && odoKm >= 0 && odoKm <= 9999999;
 }
