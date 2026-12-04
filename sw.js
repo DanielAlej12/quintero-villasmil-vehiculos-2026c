@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tranzitmotor-shell-v1.1.0';
+const CACHE_NAME = 'tranzitmotor-shell-v2.0.1';
 const APP_SHELL = [
   './',
   './index.html',
